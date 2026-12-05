@@ -1,3 +1,11 @@
+@description('Resource tags for cost tracking and ownership.')
+param tags object = {
+  environment: environment
+  owner: 'cloud-team'
+}
+
+
+
 @description('specify environment for the storage account')
 param environment string = 'dev'
 
