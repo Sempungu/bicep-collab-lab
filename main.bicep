@@ -1,3 +1,4 @@
+//Looks clean—@description decorator is present and tags use an object type.
 @description('Resource tags for cost tracking and ownership.')
 param tags object = {
   environment: environment
